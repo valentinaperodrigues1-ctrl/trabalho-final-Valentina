@@ -1,5 +1,6 @@
 
 Esta pasta contém os conjuntos de dados utilizados no projeto.
+
 Nice Rooms: Hotel Revenue, MARS and Reviews
 Two years of trading for fourteen fictional hotels in the invented waterfront city of Port Alder, published so that revenue management, rate positioning and review analytics can be demonstrated and tested without a licensed extract. Every hotel, rate, booking and review here is generated. No real property, guest or channel is represented.
 
