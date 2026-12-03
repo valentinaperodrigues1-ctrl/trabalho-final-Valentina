@@ -33,7 +33,7 @@ jobs:
       - name: Preparar arquivos do dashboard
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dashboard
+          path: ./dashboard/dashboard
 
       - name: Publicar site
         id: deployment
